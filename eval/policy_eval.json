@@ -1,0 +1,157 @@
+[
+ {
+  "question": "What is the maximum deduction under section 80C?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80C overview"
+ },
+ {
+  "question": "Which investments qualify for 80C?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80C overview"
+ },
+ {
+  "question": "How long is the lock-in for ELSS mutual funds?",
+  "doc": "tax_deductions.md",
+  "heading": "ELSS funds and lock-in"
+ },
+ {
+  "question": "What is the PPF maturity period?",
+  "doc": "tax_deductions.md",
+  "heading": "PPF rules"
+ },
+ {
+  "question": "Minimum and maximum yearly PPF deposit?",
+  "doc": "tax_deductions.md",
+  "heading": "PPF rules"
+ },
+ {
+  "question": "Is there an extra tax deduction for NPS contributions?",
+  "doc": "tax_deductions.md",
+  "heading": "NPS additional deduction 80CCD(1B)"
+ },
+ {
+  "question": "How much health insurance premium can I claim under 80D for my parents?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80D health insurance"
+ },
+ {
+  "question": "Can I pay my health premium in cash and still claim deduction?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80D health insurance"
+ },
+ {
+  "question": "How is HRA exemption calculated?",
+  "doc": "tax_deductions.md",
+  "heading": "Standard deduction and HRA"
+ },
+ {
+  "question": "Do I need landlord PAN for rent above one lakh?",
+  "doc": "tax_deductions.md",
+  "heading": "Standard deduction and HRA"
+ },
+ {
+  "question": "What are the new tax regime slabs?",
+  "doc": "income_tax_regimes.md",
+  "heading": "New tax regime slabs"
+ },
+ {
+  "question": "What are the old regime tax slabs?",
+  "doc": "income_tax_regimes.md",
+  "heading": "Old tax regime slabs"
+ },
+ {
+  "question": "Is there a tax rebate if my income is 12 lakh?",
+  "doc": "income_tax_regimes.md",
+  "heading": "Rebate under section 87A"
+ },
+ {
+  "question": "Which tax regime should I choose?",
+  "doc": "income_tax_regimes.md",
+  "heading": "Which regime to choose"
+ },
+ {
+  "question": "What is the waiting period for pre-existing diseases?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Waiting periods"
+ },
+ {
+  "question": "What is a moratorium period in health insurance?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Moratorium period"
+ },
+ {
+  "question": "What does co-payment mean in a health policy?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Co-payment and deductibles"
+ },
+ {
+  "question": "Why was my claim reduced because of the room rent cap?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Room rent limits and proportionate deduction"
+ },
+ {
+  "question": "What is the difference between cashless and reimbursement claims?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Cashless vs reimbursement"
+ },
+ {
+  "question": "What is not covered by health insurance?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Common exclusions"
+ },
+ {
+  "question": "What is a no claim bonus?",
+  "doc": "health_insurance_terms.md",
+  "heading": "No-claim bonus and renewal"
+ },
+ {
+  "question": "Can I port my health policy to another insurer?",
+  "doc": "health_insurance_terms.md",
+  "heading": "No-claim bonus and renewal"
+ },
+ {
+  "question": "How much term life cover should I buy?",
+  "doc": "term_life_insurance.md",
+  "heading": "How much cover to buy"
+ },
+ {
+  "question": "What is the free look period for life insurance?",
+  "doc": "term_life_insurance.md",
+  "heading": "Free look period"
+ },
+ {
+  "question": "What is claim settlement ratio?",
+  "doc": "term_life_insurance.md",
+  "heading": "Claim settlement ratio"
+ },
+ {
+  "question": "What riders can I add to a term plan?",
+  "doc": "term_life_insurance.md",
+  "heading": "Riders"
+ },
+ {
+  "question": "Is an LIC endowment policy good for protection?",
+  "doc": "term_life_insurance.md",
+  "heading": "LIC endowment vs term"
+ },
+ {
+  "question": "How many months of expenses should an emergency fund hold?",
+  "doc": "savings_basics.md",
+  "heading": "Emergency fund"
+ },
+ {
+  "question": "Explain the 50/30/20 budgeting rule",
+  "doc": "savings_basics.md",
+  "heading": "The 50/30/20 rule"
+ },
+ {
+  "question": "What savings rate should I aim for?",
+  "doc": "savings_basics.md",
+  "heading": "Savings rate benchmark"
+ },
+ {
+  "question": "What is a SIP?",
+  "doc": "savings_basics.md",
+  "heading": "SIP basics"
+ }
+]

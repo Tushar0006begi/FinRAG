@@ -1,0 +1,72 @@
+[
+ {
+  "question": "Can I cancel my life policy right after buying it and get my money back?",
+  "doc": "term_life_insurance.md",
+  "heading": "Free look period"
+ },
+ {
+  "question": "What will my nominee receive if I die during the policy term?",
+  "doc": "term_life_insurance.md",
+  "heading": "What term insurance covers"
+ },
+ {
+  "question": "The hospital gave me a costlier room and the insurer cut my payout",
+  "doc": "health_insurance_terms.md",
+  "heading": "Room rent limits and proportionate deduction"
+ },
+ {
+  "question": "How many years before my existing illness gets covered?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Waiting periods"
+ },
+ {
+  "question": "After five years can the insurer still reject my claim?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Moratorium period"
+ },
+ {
+  "question": "What fixed percent of every claim do I pay out of pocket?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Co-payment and deductibles"
+ },
+ {
+  "question": "Is the interest I earn on PPF taxable?",
+  "doc": "tax_deductions.md",
+  "heading": "PPF rules"
+ },
+ {
+  "question": "Which instruments can reduce my taxable income by 1.5 lakh?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80C overview"
+ },
+ {
+  "question": "How much should I keep aside for a rainy day?",
+  "doc": "savings_basics.md",
+  "heading": "Emergency fund"
+ },
+ {
+  "question": "Are dental treatments covered by my health plan?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Common exclusions"
+ },
+ {
+  "question": "Optional add-ons like critical illness cover for a term plan",
+  "doc": "term_life_insurance.md",
+  "heading": "Riders"
+ },
+ {
+  "question": "Does hiding my diabetes from the insurer matter?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Pre-existing disease and disclosure"
+ },
+ {
+  "question": "Which investments are eligible for the 1.5 lakh deduction?",
+  "doc": "tax_deductions.md",
+  "heading": "Section 80C overview"
+ },
+ {
+  "question": "What is excluded from a health policy?",
+  "doc": "health_insurance_terms.md",
+  "heading": "Common exclusions"
+ }
+]

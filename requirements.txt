@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+streamlit>=1.35
+pytest>=7.4
+# optional: natural-language answers from Claude
+# anthropic>=0.40
+# optional: neural embeddings instead of TF-IDF
+# sentence-transformers>=2.7
